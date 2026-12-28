@@ -61,7 +61,7 @@ repos:
       - id: shellcheck
 
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: 6e7504451511eaeb62a3e7f14d63b0296cbf86eb  # frozen: v2.15.1
+    rev: f20b0ce524894ab7e0a90cbe4ffe6f3b259eb751  # frozen: v2.17.0
     hooks:
       - id: hadolint
 
