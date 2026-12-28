@@ -2,12 +2,12 @@
 # decides the next release (see the release job in ci.yml). This check keeps it
 # a valid Conventional Commit and is a required status check on main.
 #
-# pull_request_target also runs for PRs from forks. It is safe here because the
-# job never checks out or executes code from the pull request.
+# Not pull_request_target: GitHub blocks that event by default in public
+# repositories, and reading the title needs no more than a read-only token.
 name: PR Title
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, edited, synchronize]
 
 permissions: {}
